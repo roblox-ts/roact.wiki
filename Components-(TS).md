@@ -51,6 +51,10 @@ Clock.init = init;
 Clock.render = render;
 Clock.didMount = didMount;
 Clock.willUnmount = willUnmount;
+
+const handle = Roact.mount(Roact.createElement(Clock), PlayerGui, "Clock UI");
+wait(10);
+Roact.unmount(handle);
 ```
 
 Type-Safing
@@ -124,4 +128,8 @@ Clock.init = init;
 Clock.render = render;
 Clock.didMount = didMount;
 Clock.willUnmount = willUnmount;
+
+const handle = Roact.mount(Roact.createElement(Clock), PlayerGui, "Clock UI");
+wait(10);
+Roact.unmount(handle);
 ```
