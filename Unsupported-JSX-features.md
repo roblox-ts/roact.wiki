@@ -6,12 +6,6 @@ These are the parts of JSX that arent supported by `roblox-ts/rbx-roact` right n
 <frame>Text here is not supported</frame>
 ```
 
-## Spread attributes
-`roblox-ts` will silently fail on this.
-```jsx
-<frame {...props}/>
-```
-
 ## Boolean attribute defaulting to "true"
 `roblox-ts` will silently fail on this.
 ```jsx
