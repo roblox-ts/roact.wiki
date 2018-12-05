@@ -8,7 +8,7 @@
   - Events ([lua](https://roblox.github.io/roact/guide/events/))
 - Advanced Concepts
   - Refs ([lua](https://roblox.github.io/roact/advanced/refs/))
-  - Portals ([lua](https://roblox.github.io/roact/advanced/portals/))
+  - [Portals](https://github.com/roblox-ts/rbx-roact/wiki/Portals) ([lua](https://roblox.github.io/roact/advanced/portals/))
 - [Unsupported JSX](https://github.com/roblox-ts/rbx-roact/wiki/Unsupported-JSX-features)
 - API Reference ([lua](https://roblox.github.io/roact/api-reference/))
   - [Roact Methods](https://github.com/roblox-ts/rbx-roact/wiki/API-Reference-(Roact))
