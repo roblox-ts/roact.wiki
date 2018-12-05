@@ -1,3 +1,5 @@
+# Component Classes
+
 ## class Roact.Component
 The base component instance that can be extended to make stateful components.
 
@@ -16,9 +18,31 @@ class ... extends Roact.PureComponent<S, P>
 ```
 
 
-## class Roact.Portal
+## class Roact.Portal 
 ```ts
 interface PortalProps { instance: Instance; }
 class Roact.Portal extends Roact.Component<{}, PortalProps>
 ```
 > _⚠️ This class cannot be inherited ⚠️_
+
+# Component API
+## defaultProps
+```ts
+class ... extends Roact.Component<S, P> {
+    static defaultProps: P = {
+        // ...
+    };
+}
+```
+If `defaultProps` is defined on a stateful component, any props that aren't specified when a component is created will be taken from there.
+
+## constructor
+```ts
+class ... extends Roact.Component<S, P> {
+    constructor(props: P) {
+        super(props);
+        // ...
+    }
+}
+```
+The constructor is called exactly once when a new instance of a component is created. It can be used to set up the initial `state` as well as any non-`render` related values directly on the component.
