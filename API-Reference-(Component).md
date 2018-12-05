@@ -23,7 +23,7 @@ class ... extends Roact.PureComponent<S, P>
 interface PortalProps { instance: Instance; }
 class Roact.Portal extends Roact.Component<{}, PortalProps>
 ```
-> _⚠️ This class cannot be inherited ⚠️_
+> ⚠️ This class cannot be inherited
 
 # Component API
 ## defaultProps
@@ -46,3 +46,15 @@ class ... extends Roact.Component<S, P> {
 }
 ```
 The constructor is called exactly once when a new instance of a component is created. It can be used to set up the initial `state` as well as any non-`render` related values directly on the component.
+
+## render
+```ts
+class ... extends Roact.Component<S, P>{
+    public render(): Roact.Element;
+}
+```
+`render` describes what a component should display at the current instant in time.
+
+> ℹ️ Roact assumes that `render` act likes a pure function: the result of `render` must depend only on `props` and `state`, and it must not have side-effects.
+
+> ⚠️ rbx-roact will not compile without `render` being defined.
