@@ -17,7 +17,7 @@ function PartInWorkspace() {
 **TSX**
 > ⚠️ Parts are not native JSX elements in `roblox-ts`. This is by design as Roact is intended for UI use. To get around that, you will have to use `Roact.createElement`.
 
-```tsx
+```jsx
 function PartInWorkspace() {
 	return <Roact.Portal target={Workspace}>
 		{Roact.createElement("Part", {
