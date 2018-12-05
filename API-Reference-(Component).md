@@ -37,6 +37,19 @@ class ... extends Roact.Component<S, P> {
 ```
 If `defaultProps` is defined on a stateful component, any props that aren't specified when a component is created will be taken from there.
 
+## props.children
+```ts
+class ... extends Roact.Component<S, P> {
+    constructor(props: P) {
+        super(props);
+    }
+    public render(): Roact.Element {
+        return Roact.oneChild(this.props.children);
+    }
+}
+```
+> ⚠️ `props.children` will not work unless you explicitly define the constructor. This is due to how the typescript classes are compiled. If you want to use it without the constructor, you can use `this.props[Roact.Children]`
+
 ## constructor
 ```ts
 class ... extends Roact.Component<S, P> {
