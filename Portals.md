@@ -136,9 +136,7 @@ class ModalButtonTSX extends Roact.Component<ModalButtonState> {
 		return <textbutton 
 			Size={new UDim2(0, 400, 0, 300)}
 			Text="Click me to open modal dialog!"
-			Event={{
-			Activated = () => this.setState({dialogOpen: true}),
-		}}>
+			Event={{Activated = () => this.setState({dialogOpen: true})}}>
 			{() => dialog}
 		</textbutton>;
 	}
