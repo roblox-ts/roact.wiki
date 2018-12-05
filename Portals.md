@@ -19,7 +19,7 @@ function PartInWorkspace() {
 
 ```tsx
 function PartInWorkspace() {
-	return <Roact.Portal>
+	return <Roact.Portal target={Workspace}>
 		{Roact.createElement("Part", {
 			Anchored: true,
 		})}
