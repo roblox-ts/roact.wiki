@@ -1,6 +1,6 @@
 - [Home](home)
 - Guide
-  - Installation ([lua](https://roblox.github.io/roact/guide/installation/))
+  - [Installation](https://github.com/roblox-ts/rbx-roact/wiki/Installation) ([lua](https://roblox.github.io/roact/guide/installation/))
   - Hello, Roact! ([lua](https://roblox.github.io/roact/guide/hello-roact/))
   - Elements ([lua](https://roblox.github.io/roact/guide/elements/))
   - [Components](Components) ([lua](https://roblox.github.io/roact/guide/components/))
