@@ -11,6 +11,8 @@
   - Portals ([lua](https://roblox.github.io/roact/advanced/portals/))
 - [Unsupported JSX Features](https://github.com/roblox-ts/rbx-roact/wiki/Unsupported-JSX-features)
 - API Reference ([lua](https://roblox.github.io/roact/api-reference/))
+  - [Roact Methods](https://github.com/roblox-ts/rbx-roact/wiki/API-Reference-(Roact))
+  - [Roact Classes](https://github.com/roblox-ts/rbx-roact/wiki/API-Reference-(Component)) _(Components)_
 
 ⚠️ = Not supported yet
 
