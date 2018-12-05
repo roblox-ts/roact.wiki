@@ -23,6 +23,7 @@ class ... extends Roact.PureComponent<S, P>
 interface PortalProps { instance: Instance; }
 class Roact.Portal extends Roact.Component<{}, PortalProps>
 ```
+Used in [Portals](Portals).
 > ⚠️ This class cannot be inherited
 
 # Component API
