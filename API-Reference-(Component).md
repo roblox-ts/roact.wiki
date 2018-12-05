@@ -50,7 +50,9 @@ The constructor is called exactly once when a new instance of a component is cre
 ## render
 ```ts
 class ... extends Roact.Component<S, P>{
-    public render(): Roact.Element;
+    public render(): Roact.Element {
+        // return Roact.Element here.
+    }
 }
 ```
 `render` describes what a component should display at the current instant in time.
@@ -58,3 +60,28 @@ class ... extends Roact.Component<S, P>{
 > ℹ️ Roact assumes that `render` act likes a pure function: the result of `render` must depend only on `props` and `state`, and it must not have side-effects.
 
 > ⚠️ rbx-roact will not compile without `render` being defined.
+
+## setState
+```ts
+class ... extends Roact.Component<S, P>{
+    public setState(
+        stateFn: (prevState: Readonly<S>, props: P): AnyKeyValueOf<S>,
+    ): void;
+    public setState(
+        state: AnyKeyValueOf<S>,
+    ): void;
+}
+```
+
+> ⚠️ `setState` can be called from anywhere except:
+>
+> Lifecycle hooks: `willUnmount`
+> Pure functions: `render`, `shouldUpdate`
+> 
+> Calling `setState` inside of `init` or `willUpdate` has special behavior. Because Roact is already going to update component in these cases, that update will be replaced instead of another being scheduled.
+> 
+> Roact may support calling `setState` in currently-disallowed places in the future.
+
+> ⚠️ `setState` **does not always resolve synchronously**! Roact may batch and reschedule state updates in order to reduce the number of total renders.
+> 
+> When depending on the previous value of state, like when incrementing a counter, use the functional form to guarantee that all state updates occur!
