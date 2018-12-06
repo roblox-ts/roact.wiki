@@ -54,6 +54,6 @@ function test(): Roact.Element[] {
 const element = <screengui>{test()}</screengui>;
 ```
 ```jsx
-const variable= [<frame/>, </frame>];
+const variable = [<frame/>, <frame/>];
 const element = <screengui>{variable}</screengui>;
 ```
