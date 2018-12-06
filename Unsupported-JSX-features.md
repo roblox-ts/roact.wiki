@@ -45,11 +45,15 @@ const element = <screengui>{test()}</screengui>;
 
 > ⚠️ The features below are only available `> 0.0.18`!
 
-Variable that returns `Roact.Element[]`
+Function/Variable that returns `Roact.Element[]`
 ```jsx
 function test(): Roact.Element[] {
     return [<frame/>, <frame/>];
 }
 
 const element = <screengui>{test()}</screengui>;
+```
+```jsx
+const variable= [<frame/>, </frame>];
+const element = <screengui>{variable}</screengui>;
 ```
