@@ -3,13 +3,13 @@ These are the parts of JSX that arent supported by `roblox-ts/rbx-roact` right n
 ## Text between elements (⚠️ Roact Limitation)
 `roblox-ts` will explicitly show an error message about this during compilation.
 ```jsx
-<frame>Text here is not supported</frame>
+const element = <frame>Text here is not supported</frame>;
 ```
 
 ## Boolean attribute defaulting to "true"
 `roblox-ts` will silently fail on this.
 ```jsx
-<frame Active/>
+const element = <frame Active/>;
 ```
 
 ## Expressions (Most, ⚠️ Roact Limitation)
@@ -18,19 +18,20 @@ These are the parts of JSX that arent supported by `roblox-ts/rbx-roact` right n
 
 String
 ```jsx
-<frame>{"Hello, World!"}</frame>
+const element = <frame>{"Hello, World!"}</frame>;
 ```
 Number, or any sort of numeric expression
 ```jsx
-<frame>{10}</frame>
+const element = <frame>{10}</frame>;
 ```
-Variable
+Variable 
+> In later versions of `roblox-ts` (`> 0.0.18`), Variables of type `Roact.Element[]` or `Roact.Element` are allowed.
 ```jsx
-<frame>{variable}</frame>
+const element = <frame>{variable}</frame>;
 ```
 Arrow Function
 ```jsx
-<frame>{() => ...}</frame>
+const element = <frame>{() => ...}</frame>;
 ```
 ### Allowed
 Function Call (Roact.Element return type only)
@@ -39,5 +40,16 @@ function test(): Roact.Element {
     return <frame/>;
 }
 
-<screengui>{test()}</screengui>
+const element = <screengui>{test()}</screengui>;
+```
+
+> ⚠️ The features below are only available `> 0.0.18`!
+
+Variable that returns `Roact.Element[]`
+```jsx
+function test(): Roact.Element[] {
+    return [<frame/>, <frame/>];
+}
+
+const element = <screengui>{test()}</screengui>;
 ```
