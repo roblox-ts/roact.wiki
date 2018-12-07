@@ -37,14 +37,11 @@ class ... extends Roact.Component<S, P> {
 ```
 If `defaultProps` is defined on a stateful component, any props that aren't specified when a component is created will be taken from there.
 
-## props.children
+## props[Roact.Children]
 ```ts
 class ... extends Roact.Component<S, P> {
-    constructor(props: P) {
-        super(props);
-    }
     public render(): Roact.Element {
-        return Roact.oneChild(this.props.children);
+        return Roact.oneChild(this.props[Roact.Children]);
     }
 }
 ```
