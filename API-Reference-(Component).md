@@ -45,6 +45,7 @@ class ... extends Roact.Component<S, P> {
     }
 }
 ```
+This contains any child elements that have been passed to this component.
 ## constructor
 ```ts
 class ... extends Roact.Component<S, P> {
