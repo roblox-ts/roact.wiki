@@ -45,8 +45,6 @@ class ... extends Roact.Component<S, P> {
     }
 }
 ```
-> ⚠️ `props.children` will not work unless you explicitly define the constructor. This is due to how the typescript classes are compiled. If you want to use it without the constructor, you can use `this.props[Roact.Children]`
-
 ## constructor
 ```ts
 class ... extends Roact.Component<S, P> {
