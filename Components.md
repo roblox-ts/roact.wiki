@@ -36,7 +36,7 @@ interface GreetingProps {
 	name: string;
 }
 
-class Greeting extends Roact.Component<{}, GreetingProps> {
+class Greeting extends Roact.Component<GreetingProps> {
 	public render(): Roact.Element {
 		return Roact.createElement("TextLabel", {
 			Text: `Hello, ${this.props.name}`
@@ -51,7 +51,7 @@ interface GreetingProps {
 	name: string;
 }
 
-class Greeting extends Roact.Component<{}, GreetingProps> {
+class Greeting extends Roact.Component<GreetingProps> {
 	public render(): Roact.Element {
 		return <textlabel Text={`Hello, ${this.props.name}`}/>;
 	}
