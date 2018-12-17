@@ -16,7 +16,7 @@ We can set up the initial state of a stateful component inside of the constructo
 interface MyComponentState {
     currentTime: number;
 }
-class MyComponent extends Roact.Component<MyComponentState> {
+class MyComponent extends Roact.Component<{}, MyComponentState> {
     constructor() {
         super({});
         this.setState({
@@ -32,7 +32,7 @@ There's another form of `setState` we can use. When the new state we want our co
 
 ```ts
 // ...
-class MyComponent extends Roact.Component<MyComponentState> {
+class MyComponent extends Roact.Component<{}, MyComponentState> {
     // ...
     public didMount() { 
         self.setState(state => {
@@ -70,7 +70,7 @@ interface ClockState {
     currentTime: number,
 }
 
-class Clock extends Roact.Component<ClockState> {
+class Clock extends Roact.Component<{}, ClockState> {
 	private running: boolean = false;
 
 	constructor() {
