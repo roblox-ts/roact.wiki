@@ -4,24 +4,25 @@
 The base component instance that can be extended to make stateful components.
 
 ```ts
-class ... extends Roact.Component<S, P>
+class ... extends Roact.Component<P, S>
 ```
-- `S` is the type of the `state`.
 - `P` is the type of the `props`.
-Both can be omitted if not required. If you want to use `props` but not `state`, simply put `{}` as your state. If you want to use `state` but not `props`, omit `P`. 
+- `S` is the type of the `state`.
+
+Both can be omitted if not required. If you want to use `props` but not `state`, simply omit `S`. If you want to use `state` but not `props`, set your props as `{}`. 
 
 
 ## class Roact.PureComponent
 Exactly like `Roact.Component` except `shouldUpdate` is handled differently.
 ```ts
-class ... extends Roact.PureComponent<S, P>
+class ... extends Roact.PureComponent<P, S>
 ```
 
 
 ## class Roact.Portal 
 ```ts
 interface PortalProps { instance: Instance; }
-class Roact.Portal extends Roact.Component<{}, PortalProps>
+class Roact.Portal extends Roact.Component<PortalProps, {}>
 ```
 Used in [Portals](Portals).
 > ⚠️ This class cannot be inherited
@@ -29,7 +30,7 @@ Used in [Portals](Portals).
 # Component API
 ## defaultProps
 ```ts
-class ... extends Roact.Component<S, P> {
+class ... extends Roact.Component<P, S> {
     static defaultProps: P = {
         // ...
     };
@@ -39,7 +40,7 @@ If `defaultProps` is defined on a stateful component, any props that aren't spec
 
 ## props[Roact.Children]
 ```ts
-class ... extends Roact.Component<S, P> {
+class ... extends Roact.Component<P, S> {
     public render(): Roact.Element {
         return Roact.oneChild(this.props[Roact.Children]);
     }
@@ -48,7 +49,7 @@ class ... extends Roact.Component<S, P> {
 This contains any child elements that have been passed to this component.
 ## constructor
 ```ts
-class ... extends Roact.Component<S, P> {
+class ... extends Roact.Component<P, S> {
     constructor(props: P) {
         super(props);
         // ...
@@ -59,7 +60,7 @@ The constructor is called exactly once when a new instance of a component is cre
 
 ## render
 ```ts
-class ... extends Roact.Component<S, P>{
+class ... extends Roact.Component<P, S>{
     public render(): Roact.Element {
         // return Roact.Element here.
     }
@@ -73,7 +74,7 @@ class ... extends Roact.Component<S, P>{
 
 ## setState
 ```ts
-class ... extends Roact.Component<S, P>{
+class ... extends Roact.Component<P, S>{
     public setState(
         stateFn: (prevState: Readonly<S>, props: P): AnyKeyValueOf<S>,
     ): void;
