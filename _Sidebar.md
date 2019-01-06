@@ -1,15 +1,1 @@
-- [Home](home)
-- Guide
-  - [Installation](Installation) ([lua](https://roblox.github.io/roact/guide/installation/))
-  - Hello, Roact! ([lua](https://roblox.github.io/roact/guide/hello-roact/))
-  - Elements ([lua](https://roblox.github.io/roact/guide/elements/))
-  - [Components](Components) ([lua](https://roblox.github.io/roact/guide/components/))
-  - [State and Lifecycle](State-and-Lifecycle) ([lua](https://roblox.github.io/roact/guide/state-and-lifecycle/))
-  - Events ([lua](https://roblox.github.io/roact/guide/events/))
-- Advanced Concepts
-  - Refs ([lua](https://roblox.github.io/roact/advanced/refs/))
-  - [Portals](Portals) ([lua](https://roblox.github.io/roact/advanced/portals/))
-- [Unsupported JSX](Unsupported-JSX-features)
-- API Reference ([lua](https://roblox.github.io/roact/api-reference/))
-  - [Roact Methods](API-Reference-(Roact))
-  - [Roact Classes](API-Reference-(Component)) _(Components)_
+Documentation moved to [roblox-ts docs](https://roblox-ts.github.io/docs/roact/)
